@@ -1,0 +1,3 @@
+- insert:
+    - id: local-inference
+      name: dsh-local-switcher

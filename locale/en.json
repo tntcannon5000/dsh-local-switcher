@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local Switcher",
+    "description": "Connect local OpenAI-compatible servers and choose their models from one group in the chat picker."
+  }
+}
